@@ -1,0 +1,1 @@
+typeSearchIndex = [{"p":"gui","l":"AddQuestionFrame"},{"p":"gui","l":"AdminDashboardFrame"},{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"util","l":"CompetitorList"},{"p":"db","l":"DBConnection"},{"p":"gui","l":"EditQuestionFrame"},{"p":"model","l":"Name"}];updateSearchResults();

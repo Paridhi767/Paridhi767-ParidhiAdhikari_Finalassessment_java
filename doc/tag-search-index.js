@@ -1,0 +1,1 @@
+tagSearchIndex = [{"l":"Overall Score Calculation","h":"class util.CompetitorList","d":"Section","u":"util/CompetitorList.html#overall-score-calculation-heading"},{"l":"Serialized Form","h":"","u":"serialized-form.html"},{"l":"Usage Example","h":"class util.CompetitorList","d":"Section","u":"util/CompetitorList.html#usage-example-heading"}];updateSearchResults();
